@@ -1,1 +1,0 @@
-![](https://www.google.com/search?sca_esv=560124145&rlz=1C1PRUI_enBR1072BR1072&sxsrf=AB5stBhI-Z4jw9G9BIG-NPVwxCYQLZJT5g:1692989615611&q=satan&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjkjpblvfiAAxUhYKQEHTPtCQUQ0pQJegQIDRAB&biw=849&bih=836&dpr=1#imgrc=Raq1T_TMPeo4wM)
